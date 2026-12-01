@@ -4,3 +4,4 @@ def multiply(a, b):
 
 if __name__ == "__main__":
     print(multiply(5, 6))
+    print("Testing Jenkins Poll SCM")
